@@ -1,0 +1,8 @@
+[2026-07-26 09:40:57] [Error: insert into `stat_hourly` (`down`, `monitor_id`, `ping`, `ping_max`, `ping_min`, `timestamp`, `up`) values (0, 2, 34.5, 53, 16, 1785045600, 2) - SQLITE_CONSTRAINT: UNIQUE constraint failed: stat_hourly.monitor_id, stat_hourly.timestamp] {
+  errno: 19,
+  code: 'SQLITE_CONSTRAINT'
+}
+[2026-07-26 09:40:58] [Error: insert into `stat_minutely` (`down`, `monitor_id`, `ping`, `ping_max`, `ping_min`, `timestamp`, `up`) values (0, 4, 0.089, 0.092, 0.086, 1785048000, 2) - SQLITE_CONSTRAINT: UNIQUE constraint failed: stat_minutely.monitor_id, stat_minutely.timestamp] {
+  errno: 19,
+  code: 'SQLITE_CONSTRAINT'
+}

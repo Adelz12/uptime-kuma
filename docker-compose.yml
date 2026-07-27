@@ -1,0 +1,31 @@
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2
+    container_name: uptime-kuma
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./data/uptime-kuma:/app/data
+    networks:
+      - default
+      - loki-stack_default
+      - opensearch-stack_opensearch-net
+  autokuma:
+    image: ghcr.io/bigboot/autokuma:latest
+    container_name: autokuma
+    restart: unless-stopped
+    environment:
+      AUTOKUMA__KUMA__URL: http://uptime-kuma:3001
+      AUTOKUMA__KUMA__USERNAME: admin
+      AUTOKUMA__KUMA__PASSWORD: "${AUTOKUMA_PASSWORD}"
+      AUTOKUMA__STATIC_MONITORS: /monitors
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./data/autokuma:/data
+      - ./monitors.config:/monitors
+networks:
+  loki-stack_default:
+    external: true
+  opensearch-stack_opensearch-net:
+    external: true
