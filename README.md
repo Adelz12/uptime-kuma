@@ -7,7 +7,7 @@
 ```
 /opt/uptime-kuma/
 ├── docker-compose.yml   ← خدمتين: uptime-kuma, autokuma
-├── .env                 ← بيانات الدخول (مستثنى من Git)
+├── .env                 
 ├── data/                ← بيانات الحساب + المراقبات (تُنشأ تلقائيًا أول تشغيل)
 └── monitors.config/     ← ملفات JSON: Tags + Groups + Monitors
 ```
