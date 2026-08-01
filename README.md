@@ -1,4 +1,4 @@
-# Uptime Kuma + AutoKuma — مشروع المراقبة
+# Uptime Kuma + AutoKuma — خدمه المراقبه 
 
 نظام مراقبة آلي (Monitoring as Code): المراقبات تُضاف عبر ملفات كود بدل الواجهة.
 
