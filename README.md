@@ -1,4 +1,4 @@
-# Uptime Kuma + AutoKuma — Monitoring Project
+# Uptime Kuma + AutoKuma 
 
 Automated monitoring system (Monitoring as Code): monitors are added via code files instead of the UI.
 
