@@ -7,7 +7,7 @@ Automated monitoring system (Monitoring as Code): monitors are added via code fi
 ```
 /opt/uptime-kuma/
 ├── docker-compose.yml   ← two services: uptime-kuma, autokuma
-├── .env                 ← login credentials (excluded from Git)
+├── .env                 
 ├── data/                ← account + monitors data (auto-created on first run)
 └── monitors.config/     ← JSON files: Tags + Groups + Monitors
 ```
