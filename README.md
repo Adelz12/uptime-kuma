@@ -7,11 +7,12 @@
 ```
 /opt/uptime-kuma/
 ├── docker-compose.yml   ← خدمتين: uptime-kuma, autokuma
-├── .env                 
+├── .env                 ← بيانات الدخول (مستثنى من Git)
 ├── data/                ← بيانات الحساب + المراقبات (تُنشأ تلقائيًا أول تشغيل)
 └── monitors.config/     ← ملفات JSON: Tags + Groups + Monitors
 ```
 
+`data/` مجلد Bind Mount عادي (مو Volume) — محمي من `docker compose down -v`، وDocker ينشئه تلقائيًا لو مو موجود، بدون أي إعداد يدوي.
 ---
 
 ## كلمة السر — القاعدة الذهبية
